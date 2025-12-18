@@ -1,0 +1,17 @@
+# Node modules for backend and frontend
+backend/node_modules/
+frontend/vite-project/node_modules/
+
+# Vite build output
+frontend/vite-project/dist/
+
+# Environment variables
+backend/.env
+frontend/vite-project/.env
+
+# Logs
+*.log
+
+# Optional system files
+.DS_Store
+Thumbs.db

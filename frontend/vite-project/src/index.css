@@ -1,0 +1,24 @@
+html,body,#root { 
+    height: 100%;
+    margin:0;
+    font-family: system-ui, 
+    -apple-system, 'Segoe UI', 
+    Roboto, 'Helvetica Neue', Arial; }
+
+.container {
+      max-width:480px;
+      margin:40px auto; 
+      padding:20px; 
+      border:1px solid #eee; 
+      border-radius:8px; }
+input {
+    display:block; 
+    width:100%; 
+    padding:10px;
+    margin:8px 0; 
+    box-sizing:border-box }
+button {
+     padding:10px 14px;
+     margin-top:8px }
+a { color: blue }
+small { color: #555 }
